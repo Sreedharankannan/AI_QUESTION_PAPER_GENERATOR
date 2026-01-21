@@ -1,0 +1,1016 @@
+           CHAPTER - I
+                                                INTRODUCTION
+In today’s fast-evolving job market, choosing the right career path and acquiring relevant skills have become increasingly challenging for students and professionals. The rapid growth of technology and changing industry demands require individuals to continuously update their skills to remain employable. However, many job seekers struggle to identify the most suitable career paths and the specific skills needed to reach their professional goals. Traditional career guidance methods often rely on manual counseling or generic suggestions, which fail to provide personalized, data-driven insights.
+To overcome these challenges, the AI Career Path Predictor and Skill Gap Analyzer has been developed as an intelligent system that leverages Artificial Intelligence (AI) to guide individuals in their career development journey. The system analyzes a user’s resume, educational background, and skill set to identify strengths and weaknesses. Using AI-based natural language processing techniques, it detects missing or underdeveloped skills and predicts the most suitable career paths aligned with the user’s interests, qualifications, and current market trends.
+ 	The system also recommends personalized learning resources to help users bridge their skill gaps effectively. By integrating AI-driven prediction and recommendation capabilities, the platform provides an adaptive, data-centric approach to career planning. Users can track their progress, understand market requirements, and make informed decisions about their professional growth.
+  	As a web-based solution, the AI Career Path Predictor and Skill Gap Analyzer offers accessibility, accuracy, and real-time guidance to users anytime and anywhere. Overall, the project aims to empower learners and professionals by providing a smart, personalized, and AI-powered pathway to achieve their career goals efficiently.
+
+
+1.1 BACKGROUND
+ 	Choosing an appropriate career path and understanding the skills required to excel in that field have become increasingly complex in today’s rapidly evolving job market. Traditional career guidance methods—such as manual counseling, generic aptitude tests, or self-assessment tools—often fail to provide personalized and data-driven recommendations. These conventional approaches do not consider an individual’s unique educational background, interests, and current market trends, resulting in uncertainty and skill mismatches among students and professionals.
+  	The emergence of Artificial Intelligence (AI) has significantly transformed the landscape of career planning and skill assessment. With advancements in Natural Language Processing (NLP) and AI-driven data analytics, it is now possible to analyze a candidate’s resume, extract key skills, and compare them with current industry demands. This enables the identification of skill gaps—the difference between what an individual currently possesses and what employers expect in specific job roles.
+The proposed AI Career Path Predictor and Skill Gap Analyzer leverages these AI capabilities to deliver personalized, real-time guidance. The system analyzes user data to predict suitable career paths based on existing skills and educational qualifications, while simultaneously highlighting areas that require improvement. Furthermore, it recommends targeted learning resources that help users acquire the competencies needed for their chosen career direction.
+By integrating AI-based prediction and analysis, this system replaces traditional, one-size-fits-all guidance with a smart, adaptive, and data-driven approach to career development. It empowers students and job seekers to make informed decisions, bridge their skill gaps efficiently, and stay aligned with emerging industry trends—ultimately enhancing employability and long-term professional growth.
+   
+
+1.2 PROBLEM STATEMENT
+In the current job market, many students and professionals struggle to identify suitable career paths and understand the skills required for their desired roles. Despite having educational qualifications, they often lack clarity about which domain fits their strengths, what skills are missing, and how to bridge those gaps effectively. Traditional career guidance methods, such as counseling sessions or generic aptitude tests, fail to provide accurate, data-driven, and personalized recommendations.
+ 	Most existing platforms only provide general information about job opportunities without analyzing an individual’s unique background or current skill set. They do not consider the rapidly changing industry demands or evolving technologies that influence employability. As a result, users are unable to make informed career decisions or develop a clear roadmap for skill improvement.
+ 	There is also a lack of intelligent systems that can dynamically assess a user’s resume, extract skills, and match them with relevant job roles in the market. Without AI-driven insights, individuals find it difficult to identify missing or underdeveloped competencies that could be critical for career growth.
+ 	To overcome these challenges, this project aims to develop an AI Career Path Predictor and Skill Gap Analyzer that utilizes Artificial Intelligence to analyze resumes, identify skill deficiencies, and recommend suitable career paths. The system will provide personalized learning suggestions and real-time feedback, helping users make informed decisions about their professional development. This AI-driven approach ensures adaptability, accuracy, and relevance in guiding individuals toward successful and sustainable careers
+
+1.3 OBJECTIVES
+The main objective of the AI Career Path Predictor and Skill Gap Analyzer is to develop an intelligent and interactive system that leverages Artificial Intelligence to guide users toward suitable career paths, identify skill deficiencies, and recommend personalized learning solutions for career growth.
+To analyze user resumes using AI techniques and extract key information such as education, experience, and technical/non-technical skills.
+To predict the most suitable career paths for users based on their existing skill sets, academic background, and industry trends.
+To identify gaps between the user’s current skills and the skills required for their desired job roles through AI-driven skill gap analysis.
+To recommend personalized learning resources, certifications, and training modules to help users bridge identified skill gaps.
+To generate data visualizations and reports that highlight the user’s strengths, weaknesses, and progress over time.
+To provide real-time career insights and domain suggestions through an AI chatbot, ensuring users receive continuous guidance.
+To design a user-friendly web interface using ReactJS, enabling smooth interaction and seamless visualization of AI-generated recommendations.
+To ensure scalability, accessibility, and data security by implementing the system as a cloud-based platform accessible anytime and anywhere.
+To promote informed career decision-making through accurate, ethical, and transparent AI recommendations.
+
+
+1.4 SCOPE OF THE PROJECT
+The AI Career Path Predictor and Skill Gap Analyzer aims to create an intelligent system that assists students, graduates, and professionals in identifying suitable career paths based on their skills, qualifications, and interests. The project focuses on bridging the gap between an individual’s existing abilities and the skills demanded by the job market through smart recommendations and interactive analysis.
+ 	The system uses AI-based logic and data-driven techniques to analyze user input such as educational background, technical skills, and areas of interest. Based on this information, it suggests appropriate career options and identifies areas that need improvement for better employability.
+ 	A major feature of the platform is its Skill Gap Analyzer, which compares the user’s current skills with the skills required for selected career roles. It then recommends suitable learning paths, online courses, and certifications to help users strengthen their skillset and prepare for their chosen careers.
+ 	The platform is developed using ReactJS for the frontend and FastAPI with MongoDB for the backend, ensuring fast performance, data security, and scalability. It includes features such as user authentication, progress tracking, and AI-based recommendations, providing an engaging and personalized user experience.
+Accessible through any modern web browser, this system serves as a comprehensive career guidance and skill enhancement tool. It can be effectively used by individuals, universities, and training institutes to help learners make informed career decisions and close skill gaps efficiently.
+By combining AI-driven logic, interactive modules, and data insights, this project delivers a complete and user-friendly career development platform that empowers users to plan and progress in their professional journey with confidence.
+
+
+
+1.5 METHODOLOGY
+The development of the AI Career Path Predictor and Skill Gap Analyzer follows a structured, modular, and data-driven approach to ensure system efficiency, scalability, and user adaptability. The methodology involves the following key stages:
+Requirement Analysis: Identify user needs such as career guidance, skill assessment, and personalized learning suggestions. Analyze existing career recommendation systems to determine their limitations and define the specific objectives of the AI-based predictor and analyzer.
+System Design: The architecture is designed using a modular approach consisting of the frontend (ReactJS), backend (FastAPI), and database (MongoDB). System workflows, data flow diagrams, and user interaction models are defined to ensure smooth data processing, scalability, and maintainability
+Data Collection and Preprocessing: Collect relevant data such as job roles, required skills, and educational qualifications from reliable online sources. Organize and structure the data to support effective career prediction and skill gap analysis. This ensures that the system can provide meaningful and realistic recommendations.
+AI-Based Career Path Prediction: The system uses AI-based logic and predefined rules to analyze user input such as educational background, skills, and interests. Based on this information, it predicts suitable career paths by matching user data with stored career information and industry requirements..
+ Skill Gap Analysis: The platform compares the user’s existing skills with the skills required for the predicted or selected career paths. It identifies missing or underdeveloped skills. The system then provides personalized suggestions to help users improve in these areas
+Recommendation System: An AI-driven recommendation module provides course suggestions, certifications, and learning materials from various online platforms (like Coursera, Udemy, or LinkedIn Learning) to help users bridge their identified skill gaps and strengthen their profiles
+Frontend Development (ReactJS): A user-friendly and responsive web interface is developed to allow users to register, input their details, view their career path predictions, analyze their skill gaps, and track progress over time..
+Backend Development (FastAPI): The backend handles user authentication, data processing, and communication with the database. It manages user profiles, stores input and output data, and ensures secure and efficient system operations.
+Data Storage and Management (SQL): The system uses an SQL database to store and manage user information, career data, skill gap reports, and recommendations in a structured format. SQL ensures data consistency, integrity, and efficient querying for analysis and reporting.
+Testing and Validation: Conduct unit testing, integration testing, and user acceptance testing to ensure the system performs accurately, provides meaningful suggestions, and delivers a smooth and interactive user experience.
+Deployment and Maintenance: Deploy the system on a cloud or web server for public access. Monitor performance regularly, update content such as skills and job roles, and enhance features based on user feedback and technological advancements.
+
+
+
+
+
+
+
+
+
+
+1.6 SIGNIFICANCE OF THE PROJECT
+The AI Career Path Predictor and Skill Gap Analyzer plays a vital role in helping students, graduates, and professionals make informed career decisions through intelligent analysis and personalized guidance. The project addresses a major challenge faced by many learners — the lack of clarity about suitable career paths and the skills required to achieve them.
+This system provides a smart, data-driven solution that predicts potential career options based on the user’s educational background, interests, and existing skills. By analyzing this information, it identifies the skill gaps between the user’s current capabilities and the requirements of desired career roles, helping them understand where to improve.
+A key significance of this project is its personalized skill development recommendations. The system suggests relevant online courses, certifications, and learning resources to bridge these gaps, ensuring users can enhance their employability and stay aligned with industry needs.
+The platform also empowers users with visual progress tracking, enabling them to monitor their learning journey and measure improvement over time. Institutions such as universities, training centers, and placement cells can use this tool to support students with targeted career counseling and professional readiness programs.
+ 	Developed using ReactJS for the frontend, FastAPI for the backend, and SQL for data management, the system ensures reliability, scalability, and secure data handling. Its web-based design allows easy accessibility from any device, making career guidance and skill analysis convenient and inclusive.
+By combining AI-driven logic, career mapping, and personalized recommendations, this project significantly enhances the way individuals plan their professional growth. It promotes self-assessment, continuous learning, and informed career decision-making, empowering users to move confidently toward their goals.
+.
+
+1.7 ORGANIZATION OF THE PROJECT
+The organization of the project “AI Career Path Predictor and Skill Gap Analyzer” is structured to provide a clear and comprehensive understanding of its development, design, functionality, and significance. The project is divided into several chapters, each addressing a major stage of analysis, implementation, and evaluation. The structure ensures a logical flow and clarity for readers and evaluators.
+
+Chapter 1: Introduction
+This chapter introduces the project by explaining its background, problem statement, objectives, scope, methodology, significance, and overall organization. It highlights the need for AI-driven career guidance and skill gap identification in today’s competitive job market, setting the foundation for the subsequent chapters.
+Chapter 2: Literature Review
+This chapter presents a detailed survey of existing career guidance and skill assessment platforms. It reviews current systems such as LinkedIn Career Explorer, Coursera Career Hub, and other AI-based counseling tools. Their features and limitations are analyzed to identify the innovation gap that this project aims to fill.
+Chapter 3: System Design and Architecture
+This chapter discusses the overall design and architecture of the proposed system. It explains how different modules—such as user registration, career prediction, skill gap analysis, course recommendation, and progress tracking—are integrated. The technology stack includes ReactJS for the frontend, FastAPI for the backend, and SQL for the database. The data flow and communication between components are also described.
+Chapter 4: Implementation
+This chapter focuses on the actual development process of the system. It explains the creation of user interfaces, database structures, and backend functionalities. It also covers the integration of AI-based logic for career path prediction and skill gap analysis, along with the recommendation of suitable courses and certifications. Screenshots and code snippets are provided to illustrate the implementation.
+
+Chapter 5: Testing and Evaluation
+This chapter describes the various testing methods used to verify the functionality, accuracy, and reliability of the system. It includes unit testing, integration testing, and user acceptance testing (UAT) to ensure the system meets its intended purpose. The performance of data handling, AI-based logic, and recommendation accuracy are evaluated in detail.
+Chapter 6: Conclusion and Future Work
+This chapter summarizes the outcomes and key contributions of the project. It discusses how the system assists users in identifying career paths and bridging skill gaps effectively. Future improvements—such as integrating real-time job market data, expanding course sources, and adding AI-based career counseling chatbots—are also proposed.
+Appendices
+This section includes supporting materials such as screenshots of the user interface, database schema diagrams, sample user data, and documentation for API integration and backend modules.
+References
+A comprehensive list of research papers, online resources, technical documentation, and reference materials related to AI applications, web development, career guidance, and skill analysis is included to support the research and development process.
+
+                                                       CHAPTER -2
+       LITERATURE REVIEW AND TECHNOLOGICAL
+                                      BACKGROUND
+This chapter provides a comprehensive literature review and outlines the technological background relevant to the development of the AI-Based Career Path Predictor and Skill Gap Analyzer. The primary focus is on the evolution of AI-driven career recommendation systems, skill gap analysis methodologies, resume-based skill extraction, personalized learning suggestions, and the integration of AI technologies such as predictive analytics, and the domains of education, workforce development, and career planning..
+2.1 A SURVEY OF AI CAREER GUIDANCE & PATH PREPARATION
+Supriyono (2024) highlights the growing need for AI-based career guidance systems that replace traditional counseling methods. The study explains how AI can analyze user profiles and resumes to predict suitable career paths and identify skill gaps more accurately than manual methods. It shows the shift from fixed career suggestions to intelligent, adaptive AI systems that provide personalized recommendations and learning roadmaps. The paper also discusses challenges such as precise skill evaluation, real-time career trend analysis, and considering user interests and long-term growth. It encourages further development of AI systems for smarter career planning and continuous skill improvement.
+2.2 AI-DRIVEN SKILL GAP IDENTIFICATION & ANALYSIS
+Wafaa S. El-Kassas (2021): emphasizes the role of AI in identifying and analyzing skill gaps by extracting relevant skills from resumes, career profiles, and learning histories, and comparing them with current industry requirements. Instead of generating interview questions, the study focuses on how AI can detect missing or weak skills and provide personalized insights and improvement suggestions. It highlights the shift from static, rule-based methods to AI-driven systems like GPT and Gemini that offer more accurate, context-aware, and user-specific analysis. The paper also stresses the importance of contextual relevance, real-time evaluation, and personalized recommendations, forming a strong foundation for AI-based platforms in career path prediction and skill gap analysis.
+
+2.3 PERSONALIZED CAREER PATH RECOMMENDATION USING AI MODELS
+Hassan Shakil (2024): discusses the use of AI for personalized career path recommendations by analyzing user skills, resumes, and educational backgrounds. Instead of focusing on coding platforms, the study emphasizes how AI identifies skill gaps by comparing user profiles suitable career paths and learning resources. It highlights the benefits of adaptive AI models that update recommendations as users progress. The research shows that AI plays a key role in delivering personalized and future-focused career guidance.
+2.4 AI BASED RESUME UNDERSTANDING & SKILL EXTRATION
+Mengqi Luo (2024): This project leverages Artificial Intelligence and Natural Language Processing (NLP) to analyze user resumes, predict optimal career paths, and identify existing skill gaps. By comparing user competencies with industry requirements, it provides personalized learning recommendations and career guidance to enhance employability and professional growth.
+2.5 CONVERSATION AI FOR CAREER ASSISTANCE & FEEDBACK
+Seema A. Swani (2024): This project employs AI and NLP to parse resumes, extract key skills and experience, predict suitable career paths, and offer personalized feedback with targeted learning recommendations for skill improvement and growth.
+
+2.6 A REVIEW OF END-TO-END AI CAREER  PLATFORMS
+M.F. Mridha (2021): This project integrates AI-driven modules for resume analysis, skill gap detection, and personalized career recommendations. It emphasizes ethical AI use, data privacy, and unbiased predictions while aiming to include future enhancements like adaptive learning and multilingual support.
+                                           CHAPTER -3
+                                       SYSTEM STUDY
+3.1 EXISTING SYSTEM
+In today’s digital era, the demand for AI-driven career guidance tools is rapidly increasing, especially among students and professionals. While platforms like LinkedIn Learning, Coursera Career Academy, and Relevel provide career recommendations and skill assessments, they often lack deep personalization and holistic skill gap analysis. These limitations highlight the need for an AI Career Path Predictor and Skill Gap Analyzer that offers tailored career insights, identifies missing skills, and provides personalized learning paths for career advancement.
+3.1.1 Disadvantages of the Existing Systems
+ Lack of Personalization: Most career platforms provide generic career suggestions without analyzing individual resumes or skill profiles, leading to inaccurate career path recommendations.
+
+No Skill Gap Identification: Existing tools rarely identify the specific skills missing between a user’s current abilities and their desired career goals.
+
+Fragmented Features: Few systems integrate resume analysis, career prediction, learning recommendations, and job matching within a single unified platform.
+
+Limited Data Insights: Many platforms fail to offer detailed analytics or visual insights into user progress, making it difficult to track learning outcomes and improvements.
+
+Outdated AI Models: Some tools rely on static or rule-based systems that cannot adapt to changing job market trends or evolving skill demands.
+
+Generic Recommendations: Repetitive and non-contextual suggestions fail to align with the user’s educational background, career goals, or real-world industry requirements.
+
+
+
+
+
+3.2 MODULE DESIGN
+
+The AI Career Path Predictor and Skill Gap Analyzer is built with a modular architecture for scalability and maintainability. The User Authentication Module ensures secure registration and login, while the Resume Upload and Parsing Module extracts key details like skills, education, and experience using NLP.
+
+The Career Path Prediction Module suggests suitable career paths based on user profiles, and the Skill Gap Analysis Module identifies missing or underdeveloped skills, providing targeted improvement recommendations. The AI-Based Recommendation Module offers personalized learning resources, courses, and projects to bridge skill gaps.
+
+The Performance Tracking Module monitors progress on assessments and skill development, generating actionable insights. The Frontend Interface Module (ReactJS) delivers a responsive user experience, and the Backend Processing Module (FastAPI + MongoDB) manages logic, API integration, and secure data storage.
+
+The Frontend Interface Module, developed using ReactJS, provides a responsive and intuitive user experience for interacting with career predictions, skill assessments, and progress tracking. The Backend Processing Module, built with FastAPI and MySQL, handles application logic, AI model integration, API communications, and secure data storage. Together, these modules provide an intelligent platform to analyze skills, predict career paths, and guide personalized grow
+                                       DATA FLOW DIAGRAM
+
+
+                                             Fig 3.2 Data Flow Diagram
+3.2.1 Advantages
+
+Comprehensive Skill Analysis: The system integrates multiple key features—resume parsing, career path prediction, skill gap analysis, and personalized learning recommendations—into a single platform, providing users with a complete career guidance solution.
+Intelligent Career Insights: Leveraging AI and NLP techniques, the platform analyzes user profiles to generate personalized career suggestions and highlight skill gaps, ensuring recommendations are relevant and actionable.
+Targeted Skill Gap Identification: The platform goes beyond basic career advice by detecting precise gaps in user knowledge and competencies. By comparing current skills with the requirements of desired roles, it highlights underdeveloped areas in technical knowledge, soft skills, or domain-specific expertise. This enables users to focus on learning only what is necessary, improving efficiency in skill development and ensuring alignment with professional objectives.
+User-Centric Personalization and Engagement: The platform adapts its guidance based on user-specific factors such as role, industry, experience level, and personal goals. Users can explore focused modules, including technical skill development, soft skills enhancement, and aptitude improvement. Personalized recommendations, progress tracking dashboards, and adaptive difficulty levels increase engagement, motivation, and satisfaction, fostering a more effective learning experience.          
+Optimized Performance and Scalability: The system leverages optimized algorithms and a lightweight, modular architecture to handle large datasets, multiple user sessions, and complex AI computations efficiently. Fast data processing ensures quick analysis of resumes, instant career predictions, and real-time
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+           CHAPTER -4
+  SYSTEM SPECIFICATION
+
+4.1 Hardware Requirements
+CPU Type: Intel Core i5 Processor
+RAM Size: 4 GB
+Hard Disk Capacity: 100 GB
+4.2 Software Requirements 
+Operating System: Windows 10
+Language: Javascript,Python
+Tool: Visual Studio Code
+Software Description
+Python is a high-level, interpreted, and object-oriented scripting language known for its readability and ease of use. Its syntax emphasizes simplicity, making it an ideal choice for both beginners and experienced developers. Python's versatility is particularly beneficial for the text summarization project, enabling efficient handling of various data types and formats. Python is crucial for students and professionals in the software engineering domain, especially in fields such as web development and data processing. Its key advantages include being interpreted (allowing for immediate execution), interactive (enabling real-time coding), and object-oriented (facilitating encapsulation and modular design). The language supports functional and structured programming paradigms, making it suitable for a wide range of applications, from simple scripts to complex software systems.
+Characteristics of Python
+Supports Multiple Programming Paradigms: Python lets you use different ways to write code, so you can split a program into parts like resume checking, interviews, and user tracking easily.
+Dynamic Data Types: It can handle various input types like PDFs, documents, user answers, and AI responses without needing strict type rules.
+Automatic Garbage Collection: Python automatically manages memory, which is useful with large files and many users at the same time on a web platform.
+Integration: Python works well with other tools like MySQL for databases, Flask for web services, and APIs like Google’s Gemini for AI features.
+Python Features
+Easy to Learn and Use: Python is easy to learn and helps build AI features quickly.
+Interpreted Language: Code runs step-by-step, which helps find and fix errors fast.
+Cross-Platform Compatibility: Python works well on Windows, Linux, and macOS.
+Object-Oriented Programming Support: It supports modular design for easy system management.
+Extensibility: Python can connect with C/C++ and external AI services like Gemini.
+Web Integration: Works smoothly with web frameworks like Flask for APIs.
+NLP & AI Readiness: Supports AI tasks like language generation and sentiment analysis through libraries.
+Python's general-purpose nature makes it useful in many areas, especially for our AI-powered interview system. Key application areas include:
+Web Application: Built with FastAPI and React.js, handling user registration, career assessments, skill tracking, and recommendations.
+Resume Parsing & Analysis: Python extracts skills, education, and experience to identify strengths and skill gaps.
+AI-Powered Career Guidance: AI models suggest suitable career paths and provide personalized learning recommendations.
+Skill Gap Evaluation: Highlights missing or underdeveloped skills and suggests courses and projects to improve competencies.
+Real-Time Feedback & Tracking: Monitors progress on assessments, offering instant feedback and dashboards for continuous improvement.
+This structured information aligns with the needs of your AI-powered career  system, highlighting the essential software components, key technologies, and showcasing Python’s strengths and relevant applications within the project.
+
+
+            CHAPTER -5
+MODULE DESCRIPTION
+The AI Career Path Predictor and Skill Gap Analyzer is designed with a modular architecture to deliver personalized career guidance and skill development. Its key modules include resume parsing, career path prediction, skill gap analysis, and learning recommendations. Built with FastAPI for backend logic and MySQL for secure data storage, the platform ensures scalability, reliability, and seamless integration. By providing real-time feedback, progress tracking, and tailored insights, the system helps users identify career opportunities, address skill deficiencies, and make informed decisions for professional growth.
+5.1 USER PROFILE AND RESUME ANALYSIS
+The Resume Parsing and Profile Analysis module is a key component that examines user-uploaded resumes to extract essential information, including skills, educational qualifications, work experience, and job roles, using Natural Language Processing (NLP) techniques. The extracted data is converted into structured profiles, which serve as the foundation for career path prediction and skill gap analysis. This module enables the system to accurately understand a user’s background, assess current competencies, and provide personalized career recommendations and learning suggestions for professional growth.
+5.2 QUESTION GENERATION USING AI (GEMINI API)
+This module generates context-specific and skill-based interview questions by analyzing the structured resume data through the Gemini API. Unlike static question banks, this AI-driven approach dynamically creates questions relevant to the user’s domain and experience. The personalized questions help simulate realistic interview scenarios and adapt to the user's learning needs, enhancing the quality of preparation.
+5.3 AI BASED SKILL GAP ANALYZER
+The AI-Based Skill Gap Analyzer module evaluates user competencies by analyzing their resumes, assessment results, and performance data. Using AI and NLP techniques, it identifies missing or underdeveloped skills and compares current capabilities against the requirements of desired career paths. The system then provides personalized recommendations, including learning resources, courses, and projects, helping users bridge gaps effectively. By highlighting areas for improvement, this module enables targeted skill development and supports informed decision-making for career growth.
+5.4 LEARNING RESOURCE RECOMMENDATION SYSTEM
+This module provides personalized learning materials, courses, and project suggestions based on users’ skill gaps. It helps users efficiently bridge missing skills, improve competencies, and stay aligned with their desired career paths, supporting informed career development.
+ PERFORMANCE TRACKING AND FEEDBACK
+The Performance Tracking and Feedback module collects user data from assessments, skill evaluations, and learning activities. Using analytics stored in MySQL, it generates detailed reports on strengths, weaknesses, and progress over time. The module provides personalized recommendations and adaptive learning paths, helping users continuously improve their skills, close gaps, and make informed career decisions.
+JOB ROLE MATCHING AND MARKET TREND ANALYSIS
+The Job Role Matching and Market Trend Analysis module evaluates users’ skills, competencies, and interests to identify suitable career paths. By analyzing industry trends, in-demand roles, and required skill sets, the system recommends optimal job opportunities aligned with users’ profiles. It provides insights into emerging markets, highlights skill gaps relative to target roles, and suggests learning resources to prepare users for current and future career demands.
+
+
+
+
+
+
+
+                                             CLASS DIAGRAM
+
+                                    Fig 5.5 Class Diagram
+                                               CHAPTER -6
+                              FEASIBILITY STUDY
+TECHNOLOGY AND SYSTEM FEASIBILITY
+The AI Career Path Predictor and Skill Gap Analyzer uses Artificial Intelligence to analyze resumes, predict suitable career paths, and identify skill gaps. The system employs ReactJS for the frontend, FastAPI for the backend, and MySQL for data storage. The Gemini API supports AI-driven analysis and recommendations. These technologies ensure scalability, fast processing, and smooth integration, making the system feasible for efficient development and deployment.
+ ECONOMIC FEASIBILITY
+Economic feasibility assesses the balance between development costs and long-term benefits of the AI Career Path Predictor and Skill Gap Analyzer. The system offers high value by providing personalized career recommendations and skill gap analysis without the need for expensive consultancy or training programs. Since it uses open-source technologies like ReactJS, FastAPI, and MySQL, along with freemium AI APIs such as Gemini, the development and maintenance costs remain low. Its scalability and cloud-based architecture make it a cost-effective and sustainable solution for educational and professional guidance platforms.
+ COST-BASED STUDY
+Identifying and analyzing the costs and benefits of the AI Career Path Predictor and Skill Gap Analyzer involves two main categories:
+• Development Costs: Includes expenses for software tools, AI API usage (Gemini), backend and frontend development using FastAPI and ReactJS, database setup with MongoDB, and developer training.
+• Operating Costs: Covers recurring expenses such as cloud hosting, maintenance, data backups, and security updates. By using open-source frameworks and freemium APIs, the overall project cost remains low and financially feasible for long-term use.
+6.4 TIME-BASED STUDY
+This analysis estimates the time required to design, develop, test, and deploy the AI Career Path Predictor and Skill Gap Analyzer system. With rapid development tools such as FastAPI and ReactJS, and a modular architecture, the overall development timeline is significantly reduced. The integration of AI services like the Gemini API further streamlines processing and implementation. The entire system can be designed, developed, and deployed within 3 to 4 months, providing measurable outcomes such as real-time career predictions and skill gap analysis immediately after deployment.
+
+6.5 LEGAL FEASIBILITY
+The AI Career Path Predictor and Skill Gap Analyzer is developed in compliance with data protection and privacy regulations such as GDPR and applicable local laws. Since users upload personal information, including resumes and skill data, the system ensures secure data handling, storage, and processing. Legal feasibility also includes adherence to the terms of service and usage policies of integrated AI APIs like Gemini, ensuring ethical use of external services and minimizing potential legal risks..
+6.6 OPERATIONAL FEASIBILITY
+ 	he AI Career Path Predictor and Skill Gap Analyzer is operationally feasible as it effectively meets user needs by providing real-time career guidance, skill gap analysis, and personalized learning suggestions. Its user-friendly design and seamless integration ensure reliable performance and easy adoption by students, professionals, and institutions.
+
+ SCHEDULE FEASIBILITY
+The development of the AI Career Path Predictor and Skill Gap Analyzer is schedule-feasible within an estimated period of 3 to 4 months, covering all key phases such as requirement analysis, design, development, testing, and deployment. Using technologies like ReactJS, FastAPI, and SQL along with an agile development approach ensures efficient progress tracking and timely completion.
+                                             CHAPTER -7
+                                     SYSTEM DESIGN
+ INTRODUCTION
+
+This document outlines the architecture of the AI Career Path Predictor and Skill Gap Analyzer, describing how user profiling, career prediction, skill gap analysis, and learning recommendation modules work together through efficient data flow, database design, and API integration to deliver a seamless and intelligent user experience.
+ PROJECT EXECUTIVE SUMMARY
+The AI Career Path Predictor and Skill Gap Analyzer helps students and professionals identify suitable career paths based on their skills, education, and interests. It uses AI to predict ideal careers, analyze skill gaps, and suggest personalized learning resources. Built with ReactJS (frontend), FastAPI (backend), and SQL (database), the system ensures scalability, accuracy, and a seamless user experience.
+
+7.3 SYSTEM OVERVIEW
+The AI Career Path Predictor and Skill Gap Analyzer processes user inputs such as skills, education, and interests to predict suitable career paths and identify skill gaps. The system uses AI-based analysis to provide personalized recommendations, with ReactJS for the frontend, FastAPI for backend processing, and SQL for secure data management.
+
+High-Level System Architecture:
+
+• User Profiling Module: Collects user details such as education, skills, and interests for analysis.
+• Career Prediction Module: Uses AI to recommend suitable career paths based on the user’s profile.
+• Skill Gap Analysis Module: Compares current user skills with those required for target careers to identify gaps.
+• Recommendation Module: Suggests personalized learning resources and certifications to bridge skill gaps.
+• Progress Tracking Module: Monitors user improvement and updates recommendations accordingly.
+• Database Module: Stores user profiles, skill data, recommendations, and progress reports securely. 
+                                                    Fig 7.3 System Architecture Diagram
+ DESIGN CONSTRAINTS
+
+Resource Limitations: The system should operate efficiently on moderate computing environments using lightweight AI and web technologies.
+Data Security: Must ensure user data privacy, including personal details and skill information, through encryption and secure authentication.
+Interoperability: Should support smooth integration between frontend, backend, and databases, and be adaptable for future AI or API integrations.
+Necessary libraries, stable internet connectivity, and basic user proficiency in using the platform are assumed.
+7.5 SOFTWARE DETAILED DESIGN
+The platform is divided into modular components to clearly separate functionality and simplify development and updates.
+User Input Module
+Functionality: Collects and validates user details or resumes using NLP for data extraction.
+Security: Ensures input sanitization, file validation, and encryption to prevent data leaks.
+Career Path Prediction Module
+      Functionality Analyzes user profiles using AI and LLMs to predict career
+     .Algorithm: Employs pretrained LLMs and predictive analytics for career matching.
+Skill Gap Analysis Module
+      Functionality: Compares user skills with career requirements and missing skills.
+      Feedback: Recommends courses and projects to improve missing skills.
+AI Recommendation Module
+      Functionality: Suggests personalized job roles, learning paths, and growth options.
+Performance Analytics Module
+      Functionality: Analyzes progress and offers AI-based improvement insights..
+      Feedback: Provides performance summaries and insights.
+Feedback & Report Module
+      Functionality: Generates a summary report with predictions and recommendations.
+7.6 INPUT DESIGN
+The system’s input design emphasizes usability, accuracy, and personalization. Users interact with intuitive forms and upload options for resumes or manual data entry, ensuring smooth data collection and processing.
+Effectiveness: Collects accurate details about user skills, education, experience, and career interests for AI-based analysis.
+Simplicity: Input fields are clearly labeled with guidance prompts to help users enter relevant information easily.
+Validation: Includes checks for valid resume formats, proper data types, and secure input handling with sanitization to prevent invalid or malicious data entries.
+
+7.7 OUTPUT DESIGN
+The system’s output design ensures clarity, relevance, and interactivity, helping users easily understand their career position and growth path.
+• Career Path Recommendations: AI predicts and displays suitable job roles or career domains based on user profiles.
+• Skill Gap Insights: Identifies missing or weak skills and provides personalized course or project suggestions to improve them.
+• Performance Analytics: Shows progress charts, readiness scores, and comparison with target roles through a visual dashboard.
+ OUTPUT DESIGN CONSIDERATION
+• Purpose: Provides personalized career path predictions, skill gap insights, and   performance analytics for individual users
+• User Identification: Each output is linked to the respective user profile, displaying customized recommendations and learning paths.
+• Security: Ensures that all output data, reports, and analytics are securely stored and accessible only to authenticated users.
+7.9 CODE DESIGN
+To ensure scalability, maintainability, and easy updates, the system uses modular structures and well-established design patterns.
+• Factory Pattern: Generates different types of career path predictions, skill assessments, and learning recommendations based on user profile and target roles.
+• Strategy Pattern: Dynamically selects evaluation and analysis methods for skill gap identification, performance scoring, and career matching algorithms.
+7.10 DATABASE DESIGN
+The MYSQL database stores data in a structured and flexible format, ensuring scalability, real-time access, and efficient management of user and system data.
+User Collection: Stores user details such as name, email, password, education, skills, career interests, and preferences.
+Performance Collection: Tracks overall progress, skill gap analysis, career recommendations, and improvement metrics.
+ChatSection Collection: Stores chatbot interactions, including questions asked and user responses during guidance sessions.
+Aptitude/Skill Question Collection: Contains aptitude or skill assessment questions, answers, difficulty levels, and mapping to career roles.
+History Collection: Maintains a record of previous assessments, skill progress, learning activities, and performance summaries for each user.
+
+7.11 SYSTEM DESIGN FRAMEWORK
+The design framework Translates user requirements and career guidance features into technical specifications to guide system development and testing.
+Traceability: Each design element maps directly to a specific functional or non-functional requirement.
+Subsystem Definition: The system is modular, allowing for easy enhancements and independent testing of components.
+ Development will follow a milestone-based approach, with regular reviews to ensure alignment with user expectations and technical feasibility.
+                                              CHAPTER 8
+                                        SYSTEM TESTING
+
+ SOFTWARE TESTING 
+Before designing effective test cases, it is important to understand core testing principles. These principles guide the systematic evaluation of the AI Career Path Predictor and Skill Gap Analyzer:
+Traceability to Requirements: Every test links to user needs such as career path prediction, skill gap analysis, performance tracking, and personalized recommendations.
+Early Planning: Test strategies are developed during the design phase to identify potential issues in backend logic, AI algorithms, API calls, and database operations.
+Pareto Principle: Focus initially on critical features, including accurate career predictions, skill gap identification, and performance analytics.
+Sufficient Coverage: Ensure broad testing across modules while avoiding exhaustive testing of every scenario.
+
+Unit Testing
+Tests individual components including user profile parsing, career path prediction, skill gap analysis, aptitude evaluation, and feedback/report generation.
+
+Module Interface: Verify smooth data flow between user input, career path prediction, skill gap analysis, and performance analytics modules..
+Boundary Conditions: Handle edge cases like empty profile fields, invalid resume uploads, unusual skill entries, or extreme aptitude responses.
+
+.
+Integration Testing
+This stage validates interactions between modules such as user profile parsing, AI prediction, skill gap analysis, and frontend display.
+Ensure AI models and recommendation algorithms integrate seamlessly with parsed user data.
+Test smooth data flow between skill analysis, performance tracking, and feedback/report generation modules.
+Confirm that dashboards, reports, and visualizations display predictions, skill gaps, and analytics correctly without disruption.
+White Box Testing
+Focuses on testing the internal logic of each module, especially user profile processing, career path prediction, and data routing.
+Logical Decisions: Test conditions for career recommendations, skill gap identification, and performance scoring.
+Loops and Conditions: Verify iteration logic for question sets, skill analysis, and adaptive aptitude or learning adjustments.
+Data Structures: Test correctness of parsed user data, skill mapping, and performance tracking arrays.
+Acceptance Testing
+Conducted with end-users (students, fresh graduates, job seekers) to verify the platform meets user expectations.
+User-Driven Testing: Validate personalization of career path predictions, skill gap analysis, and learning recommendations.
+Feedback Loop: Collect suggestions to refine AI recommendations, aptitude assessments, and performance analytics.
+Alpha Testing
+Performed by developers and internal testers to identify bugs in backend processes, AI algorithms, API integration, UI responsiveness, and skill gap scoring before release.
+Beta Testing
+Conducted by real users in real-world environments such as colleges, training institutes, or workplaces. Developers do not interfere during this stage, ensuring unbiased testing outcomes and authentic user feedback.
+Black Box Testing
+     Focuses on functional behavior without internal code visibility.
+Interface Errors: Verify login, profile input, resume uploads, skill entry forms, and dashboard displays.
+Performance Testing: Measure system responsiveness for AI predictions, skill analysis, and report generation.
+Functionality Testing: Ensure career path prediction, skill gap analysis, personalized recommendations, and analytics dashboards work as expected.
+Test Cases
+     Key categories include:
+Internal Logic: Accuracy of AI-generated career predictions, skill gap identification, and adaptive recommendations.
+Input/Output Handling: Profile data entry, resume uploads, skill updates, and generated reports.
+User Interface: Correct rendering of dashboards, reports, and recommendation interfaces across devices.
+Testing combines black-box and white-box strategies to ensure reliability and accurate career guidance.
+System Implementation
+      This phase transitions the platform from development to live use.
+Sample Testing: Use test user profiles, resumes, and skill data to validate workflow.
+Error Correction: Resolve any discovered bugs or unexpected behavior in career predictions, skill gap analysis, or analytics dashboards.
+User Preparation: Train users on profile setup, resume uploads, skill inputs.
+Implementation Plan
+     Key implementation activities include:
+Planning: Create a rollout strategy, starting with a pilot phase in educational institutes, training centers, or online platforms.
+System Evaluation: Compare current manual career guidance processes to identify improvement areas.
+Change Management: Assist users in transitioning from manual career planning to AI-based career guidance.
+ Education and User Training
+      Effective user training is crucial for adoption. Training sessions should cover:
+How to create and update profiles.
+How to upload resumes.
+How to interact with the AI recommendations and chatbot.
+How to input skills, attempt adaptive aptitude tests, and review progress.
+How to interpret personalized career paths, skill gap insights, and performance reports.
+Training material should be simple, clear, and aligned with the technical level of students, graduates, or professionals to ensure smooth usage.
+                                            CHAPTER 9
+                                               SOURCE CODE  
+9.1 CODE
+main.jsx
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import './index.css'
+import App from './App.jsx'
+
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+    <App />
+  </StrictMode>,
+)
+
+App.jsx
+import { Toaster } from 'react-hot-toast';
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { AnimatePresence } from 'framer-motion';
+
+import HomePage from './Pages/HomePage';
+import Dashboard from './Pages/Dashboard';
+import UpdateDetails from './Pages/UpdateDetails';
+import SkillGapAnalysis from './Pages/SkillGapAnalysis';
+import Roadmap from './Pages/Roadmap';
+import QuizPage from './Pages/QuizPage';
+import LearningRecommendations from './Pages/LearningRecommendations';
+import Achievements from './Pages/Achievements';
+import JobRecommendations from './Pages/JobRecommendations';
+
+function AnimatedRoutes() {
+  const location = useLocation();
+
+  return (
+    <AnimatePresence mode="wait">
+      <Routes location={location} key={location.pathname}>
+        <Route path="/" element={<HomePage/>}/>
+        <Route path='/Dashboard' element={<Dashboard/>}/>
+        <Route path='/UpdateDetails' element={<UpdateDetails/>}/>
+        <Route path='/SkillGapAnalysis' element={<SkillGapAnalysis/>}/>
+        <Route path='/Roadmap' element={<Roadmap/>}/>
+        <Route path='/QuizPage' element={<QuizPage/>}/>
+        <Route path='/LearningRecommendations' element={<LearningRecommendations/>}/>
+        <Route path='/Achievements' element={<Achievements/>}/>
+        <Route path='/JobRecommendations' element={<JobRecommendations/>}/>
+      </Routes>
+    </AnimatePresence>
+  );
+}
+
+function App() {
+  return (
+    <>
+      <BrowserRouter>
+        
+        <AnimatedRoutes />
+      </BrowserRouter>
+      <Toaster position="top-center" />
+    </>
+  );
+}
+
+export default App;
+
+Main.jsx
+import { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
+import about from "../images/about.png";
+import feature from "../images/features.png";
+import '../cssFiles/Main.css';
+import Login from './Login';
+import Register from './Register';
+import profile from '../images/profile.jpg';
+import projectLogo from "../images/projectLogo.png"
+
+const Main = () => {
+  const [selectedContent, setSelectedContent] = useState("Home");
+  const [isHover, setisHover] = useState(false);
+  const [isAuthOpen, setIsAuthOpen] = useState(false);
+  const [isRegister, setIsRegister] = useState(false);
+  const [user, setUser] = useState(null);
+  const navigate = useNavigate();
+
+  useEffect(() => {
+    const storedUser = localStorage.getItem("user");
+    if (storedUser) {
+      setUser(JSON.parse(storedUser));
+    }
+  }, []);
+
+  const handleLoginSuccess = (loggedInUser) => {
+    setUser(loggedInUser);
+    setIsAuthOpen(false);
+  };
+
+  const handleLogout = () => {
+    localStorage.removeItem("user");
+    setUser(null);
+  };
+
+  const handleScrollToSection = (sectionId) => {
+    setSelectedContent(sectionId);
+    const section = document.getElementById(sectionId);
+    if (section) {
+      section.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
+  const handleStartInterview = () => {
+    if (user) {
+      navigate('/imageupload');
+    } else {
+      alert("Please log in to start the interview.");
+    }
+  };
+
+  return (
+    <div className="container">
+      <nav className="navbar">
+        <div className="logo"><img src={projectLogo} alt="" /></div>
+        <ul className="nav-links">
+          {["Home", "About", "Features", "Steps", "Contact"].map((item) => (
+            <li
+              key={item}
+              className={selectedContent === item ? "active" : ""}
+              onClick={() => handleScrollToSection(item.toLowerCase())}
+            >
+              {item}
+            </li>
+          ))}
+        </ul>
+
+        {user ? (
+          <div className="user-profile" onClick={() => setisHover(!isHover)}>
+            <div className="po1">
+              <span>Hi, {user.username} </span>
+              <span className="po"><img src={profile} alt="" /></span>
+            </div>
+            {isHover && (
+              <div className="profile-detail">
+                <img src={profile} alt="" />
+                <h3>{user.username}</h3>
+                <p>{user.email}</p>
+                <button className="logout-button" onClick={handleLogout}>Logout</button>
+              </div>
+            )}
+          </div>
+        ) : (
+          <button className="login-button" onClick={() => { setIsAuthOpen(true); setIsRegister(false); }}>Log In</button>
+        )}
+      </nav>
+
+      {isAuthOpen && (
+        <div className="auth-modal">
+          <div className="auth-content">
+            <button className="close-button" onClick={() => setIsAuthOpen(false)}>X</button>
+            {isRegister ? (
+              <Register onSwitch={() => setIsRegister(false)} />
+            ) : (
+              <Login onSwitch={() => setIsRegister(true)} onLoginSuccess={handleLoginSuccess} />
+            )}
+          </div>
+        </div>
+      )}
+
+      <div className="ab">
+        <div className="a1">
+          <div id="about" className="content">
+            <h1>AI-Based Interview Preparation Platform</h1>
+            
+          </div>
+          <div className="im1">
+            <img src={about} alt="" />
+          </div>
+        </div>
+      </div>
+
+      <div className="bu1">
+        <button className="start-button" onClick={handleStartInterview}>Start the Interview</button>
+      </div>
+      <div className="fe">
+        <div className="f1">
+          <div className="im2">
+            <img src={feature} alt="" />
+          </div>
+          <div id="features" className="features-section">
+            <h2>Key Features</h2>
+            <ul className="features-list">
+              <li>Resume Analysis</li>
+              <li>AI-driven Mock Interviews</li>
+              <li>Real-Time Answer Evaluation</li>
+              <li>Coding Challenges</li>
+              <li>Real-Time Feedback</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div id="steps" className="steps-section">
+        <h2>Steps To Use</h2>
+        <div className="steps-flowchart">
+          <div className="step"><span>1. Log In to Your Account</span></div>
+          <div className="arrow">↓</div>
+          <div className="step"><span>2. Upload Your Resume</span></div>
+          <div className="arrow">↓</div>
+          <div className="step"><span>3. Start the Mock Interview</span></div>
+          <div className="arrow">↓</div>
+          <div className="step"><span>4. Get Real-time Feedback</span></div>
+          <div className="arrow">↓</div>
+          <div className="step"><span>5. Get The Summary Report</span></div>
+          <div className="arrow">↓</div>
+          <div className="step"><span>6. Finish the Interview</span></div>
+        </div>
+      </div>
+
+      <footer id="contact" className="footer">
+        <p>Contact us: support@interviewprep.com</p>
+        <p>&copy; 2025 AI Interview Prep</p>
+      </footer>
+    </div>
+  );
+};
+
+export default Main;
+Main.py
+from flask import Flask, send_from_directory
+from flask_cors import CORS
+import os
+
+# Import your routes (separate files you will create)
+from routes.signup import signup_bp
+from routes.login import login_bp
+from routes.user_profile import user_profile_bp
+from routes.user_details import user_details_bp
+from routes.skill_gap import skill_gap_bp
+from routes.extract import extract_bp
+from routes.dashboard_previews import dashboard_previews_bp
+from routes.roadmap import roadmap_bp
+from routes.quiz import quiz_bp
+from routes.learning_recs import learning_recs_bp
+from routes.achievements import achievements_bp
+from routes.job_recs import job_recs_bp
+
+app = Flask(__name__)
+CORS(app, 
+     supports_credentials=True, 
+     origins=["http://localhost:5173"])  # allow frontend React to connect
+
+UPLOAD_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'uploads')
+@app.route('/uploads/<path:filename>')
+def serve_uploads(filename):
+    """
+    Serves files from the 'uploads' directory.
+    The <path:filename> part is crucial to handle subdirectories like 'resumes/'.
+    """
+    return send_from_directory(UPLOAD_FOLDER, filename)
+
+# Register Blueprints (each route file will have its own blueprint)
+app.register_blueprint(signup_bp, url_prefix="/api/auth")
+app.register_blueprint(login_bp, url_prefix="/api/auth")
+app.register_blueprint(user_profile_bp, url_prefix="/api/user")
+app.register_blueprint(user_details_bp, url_prefix="/api/user")
+app.register_blueprint(skill_gap_bp, url_prefix="/api/user")
+app.register_blueprint(extract_bp, url_prefix="/api/user/extract-skills")
+app.register_blueprint(dashboard_previews_bp, url_prefix='/api/user')
+app.register_blueprint(roadmap_bp, url_prefix="/api/user")
+app.register_blueprint(quiz_bp, url_prefix="/api/user")
+app.register_blueprint(learning_recs_bp, url_prefix='/api/user')
+app.register_blueprint(achievements_bp, url_prefix="/api/user")
+app.register_blueprint(job_recs_bp, url_prefix="/api/user")
+
+if __name__ == "__main__":
+    app.run(debug=True, port=5000, host="localhost")
+
+HomePage.jsx
+import { useState, useRef, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
+import AnimatedPage from "../hooks/AnimatedPage";
+import toast from 'react-hot-toast';
+import "../Styles/HomePage.css";
+import useParticleBackground from "../hooks/UseParticleBackground";
+
+export default function HomePage() {
+  const navigate = useNavigate();
+  const [activeTab, setActiveTab] = useState("signup");
+  const [otpSent, setOtpSent] = useState(false);
+  const [otp, setOtp] = useState(["", "", "", ""]);
+  const [loginEmail, setLoginEmail] = useState("");
+
+  const [signupData, setSignupData] = useState({
+    full_name: "",
+    email: "",
+    password: "",
+    confirm_password: "",
+  });
+
+  const otpRefs = Array.from({ length: 4 }, () => useRef(null));
+  const canvasRef = useRef(null);
+  useParticleBackground(canvasRef);
+
+  const handleSignupChange = (e) => {
+    const { name, value } = e.target;
+    setSignupData(prev => ({ ...prev, [name]: value }));
+  };
+
+  const handleOtpChange = (value, index) => {
+    const newOtp = [...otp];
+    newOtp[index] = value.slice(-1);
+    setOtp(newOtp);
+
+    if (value && index < otpRefs.length - 1) {
+      otpRefs[index + 1].current?.focus();
+    }
+  };
+
+  const handleSignupSubmit = async (e) => {
+    e.preventDefault();
+    if (signupData.password !== signupData.confirm_password) {
+      toast.error("❌ Passwords do not match!");
+      return;
+    }
+    const { full_name, email, password } = signupData;
+    try {
+      const res = await fetch("http://localhost:5000/api/auth/signup", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ full_name, email, password }),
+      });
+      const data = await res.json();
+      if (res.ok) {
+        toast.success("Signup Successful!");
+        setSignupData({ full_name: "", email: "", password: "", confirm_password: "" });
+        setActiveTab("login");
+      } else {
+        toast.error(data.error);
+      }
+    } catch (err) {
+      toast.error("⚠️ Server not responding");
+    }
+  };
+
+  const handleLoginSubmit = async (e) => {
+    e.preventDefault();
+    const email = e.target[0].value;
+    const password = e.target[1].value;
+    setLoginEmail(email);
+    try {
+      const res = await fetch("http://localhost:5000/api/auth/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify({ email, password }),
+      });
+      const data = await res.json();
+      if (res.ok) {
+        toast.success("OTP sent to your email!");
+        setOtpSent(true);
+      } else {
+        toast.error(data.error);
+      }
+    } catch (err) {
+      toast.error("⚠️ Server not responding");
+    }
+  };
+
+  const handleOtpVerify = async () => {
+    const enteredOtp = otp.join("");
+    try {
+      const res = await fetch("http://localhost:5000/api/auth/verify-otp", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify({ email: loginEmail, otp: enteredOtp }),
+      });
+      const data = await res.json();
+      if (res.ok) {
+        toast.success("OTP Verified! Redirecting to Dashboard...");
+        navigate("/Dashboard");
+      } else {
+        toast.error(data.error);
+      }
+    } catch (err) {
+      toast.error("⚠️ Server not responding");
+    }
+  };
+
+  return (
+    <AnimatedPage>
+      <>
+      <canvas ref={canvasRef} className="live-background-canvas"></canvas>
+
+      <div className="homepage-container">
+        <div className="intro-section">
+          <h1>
+            Navigate Your Future with <span className="highlight">AI-Powered Career Guidance</span>
+          </h1>
+          <h3 className="tagline">
+            Your personal AI mentor for skill growth & career success 🚀
+          </h3>
+          <p>
+            Our platform helps students and professionals identify skill gaps,
+            generate customized roadmaps, and stay job-ready with AI-powered
+            analysis.
+          </p>
+          <ul className="features-list">
+            <li>📌 Personalized learning roadmap based on your domain</li>
+            <li>📌 AI-generated quizzes to track your skill progress</li>
+            <li>📌 Resume analysis for final-year students</li>
+            <li>📌 Smart job recommendations using LinkedIn</li>
+            <li>📌 Secure OTP verification for account safety</li>
+          </ul>
+           <p className="why-choose">
+            Unlike generic learning platforms, our AI understands your
+            strengths and weaknesses, providing a step-by-step journey toward
+            your dream job. Learn smarter, not harder!
+          </p>
+          <div className="intro-divider"></div>
+        </div>
+
+        <div className="auth-card">
+          <div className="tab-buttons">
+            <button
+              className={activeTab === "signup" ? "active" : ""}
+              onClick={() => { setActiveTab("signup"); setOtpSent(false); }}
+            >
+              Sign Up
+            </button>
+            <button
+              className={activeTab === "login" ? "active" : ""}
+              onClick={() => { setActiveTab("login"); setOtpSent(false); }}
+            >
+              Login
+            </button>
+          </div>
+
+          {activeTab === "signup" && (
+            <form className="form" onSubmit={handleSignupSubmit}>
+              <input type="text" name="full_name" placeholder="Full Name" value={signupData.full_name} onChange={handleSignupChange} required />
+              <input type="email" name="email" placeholder="Email" value={signupData.email} onChange={handleSignupChange} required />
+              <input type="password" name="password" placeholder="Password" value={signupData.password} onChange={handleSignupChange} required />
+onSubmit={handleSignupSubmit}>
+              <input type="text" name="full_name" placeholder="Full Name" value={signupData.full_name} onChange={handleSignupChange} required />
+              <input type="email" name="email" placeholder="Email" value={signupData.email}
+              <input type="password" name="confirm_password" placeholder="Re-enter Password" value={signupData.confirm_password} onChange={handleSignupChange} required />
+              <button className="btn-primary" type="submit">Sign Up</button>
+            </form>
+          )}
+
+          {activeTab === "login" && !otpSent && (
+            <form onSubmit={handleLoginSubmit} className="form">
+              <input type="email" placeholder="Email" required />
+              <input type="password" placeholder="Password" required />
+              <button className="btn-primary">Send OTP</button>
+            </form>
+          )}
+
+          {activeTab === "login" && otpSent && (
+            <div className="otp-section">
+              <p>Enter the OTP sent to your email</p>
+              <div className="otp-inputs">
+                {otp.map((digit, i) => (
+                  <input key={i} ref={otpRefs[i]} type="text" maxLength={1} value={digit} onChange={(e) => handleOtpChange(e.target.value, i)} />
+              <button className="btn-success" type="button" onClick={handleOtpVerify}>
+                Verify OTP
+              </button>
+            </div>
+          )}
+        </div>
+      </div>
+    </>
+    </AnimatedPage>
+  );
+}
+
+
+
+
+
+
+
+
+
+9.2 RESULT & SCREENSHOTS
+
+
+
+Fig 9.2.1 SignUp and Login Page
+
+
+
+
+
+	Fig 9.2.2 Dashboard Page
+
+	Fig 9.2.3 Profile Update Page
+
+
+
+
+
+
+
+
+
+                                                        Fig 9.2.4 Achievements Page
+
+
+
+
+				    Fig 9.2.5 Roadmap Page
+
+
+
+Fig 9.2.6 Skillgap analysis Page
+
+Fig 9.2.7 Learning Recommendation Page
+
+                           Fig 9.2.8 Job Recommendation Page
+
+
+
+Fig 9.2.9 Test Review Page
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CHAPTER 10
+CONCLUSION
+The proposed system presents an AI Career Path Predictor and Skill Gap Analyzer that integrates user profile analysis, personalized career path prediction using AI models, skill gap identification, adaptive aptitude evaluation, and performance tracking. Built with a FastAPI backend and MongoDB database, the system ensures efficient data management, scalability, and seamless integration across modules. It provides tailored and interactive guidance, helping users understand suitable career paths, identify missing skills, and plan personalized learning strategies. Testing and user feedback confirm its ability to enhance career decision-making and skill development through real-time analytics, personalized recommendations, and progress tracking. While the platform offers significant advantages over traditional career guidance methods, it faces limitations in evaluating subjective skills and adapting to all job domains, offering opportunities for further improvement through AI-driven adaptive learning and domain-specific expansion.
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CHAPTER 11
+                                                FUTURE SCOPE
+Future enhancements will focus on improving the system’s intelligence, adaptability, and practical applicability in career planning. Planned developments include integrating voice- and behavior-based assessments to evaluate communication style, confidence, and soft skills. The platform will also expand support for multiple skill assessment types, implement dynamic recommendations that adapt to user progress, and integrate advanced AI models for more precise career path predictions and skill gap analysis. Additional features may include sentiment analysis, multi-language support, and real-time integration with job portals to align user guidance with industry trends. Expanding datasets with diverse profiles, skills, and learning resources will improve system accuracy and generalization. Future research will emphasize ethical AI development and robust privacy safeguards to ensure secure and responsible handling of user data.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+CHAPTER 12
+REFERENCES
+SpaCy Documentation. (2023). Industrial-Strength Natural Language Processing in Python. Retrieved from https://spacy.io/
+FastAPI Documentation. (2023). FastAPI: Modern, Fast (High-Performance) Web Framework for Building APIs with Python 3.7+. Retrieved from https://fastapi.tiangolo.com/
+React.js Documentation. (2023). A JavaScript Library for Building User Interfaces. Meta. Retrieved from https://react.dev/
+MySQL Documentation. (2023). MySQL: The World’s Most Popular Open Source Database. Retrieved from https://dev.mysql.com/doc/
+OpenAI. (2023). Gemini API Documentation. Retrieved from https://ai.google.dev/gemini
+W3C. (2022). Best Practices for Web Application Security. World Wide Web Consortium. Retrieved from https://www.w3.org/Security/
+ Resume Parser by pyresparser. (2022). Python Library for Resume Parsing. GitHub Repository. Retrieved from https://github.com/OmkarPathak/pyresparser
+ Goyal, R., & Mehta, R. (2021). AI-Based Skill Gap Analysis and Career Path Prediction in EdTech Applications. International Journal of Engineering Research & Technology, 10(6), 224–228.
+Srivastava, S., Garg, A., & Agarwal, S. (2021). AI in Career Guidance: Machine Learning Techniques for Personalized Career Recommendations. International Journal of Computer Applications, 183(43), 17–21.
+. 

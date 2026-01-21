@@ -1,0 +1,119 @@
+
+html {
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    background-color: #fafbfc;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #4a90e2;
+    padding: 15px 50px;
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+.login-btn {
+    background-color: #e51b32;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+/* Hero Section */
+.hero {
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #2d3e50;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    color: white;
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.cta-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #4a90e2;
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Features Section */
+.features, .about, .contact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #fff;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.feature-item {
+    background-color: #e3f2fd;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* About Section */
+.about {
+    color: black;
+    background-color: #f9f9f9;
+}
+
+/* Contact Section */
+.contact {
+    color: black;
+    background-color: #e3f2fd;
+}
+
+/* Footer */
+.footer {
+    color: white;
+    text-align: center;
+    padding: 15px;
+    background-color: #2d3e50;
+    
+}

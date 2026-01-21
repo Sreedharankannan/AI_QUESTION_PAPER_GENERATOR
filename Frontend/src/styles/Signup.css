@@ -1,0 +1,120 @@
+/* 🌟 Apply Styles Only to the Signup Page */
+.signup-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right, #007bff, #00c6ff);
+}
+
+/* 🌟 Centering the Signup Container */
+.signup-page .signup-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+/* 🌟 Signup Box Styling */
+.signup-page .signup-box {
+    background: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.signup-page .signup-box h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #007bff;
+}
+
+/* 🌟 Input Fields */
+.signup-page .input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.signup-page .input-group label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.signup-page .input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.signup-page .input-group input:focus {
+    border-color: #007bff;
+    box-shadow: 0px 0px 5px rgba(0, 123, 255, 0.5);
+}
+
+/* 🌟 Signup Button */
+.signup-page .signup-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #e40a0a;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+.signup-page .signup-btn:hover {
+    background-color: #dc8331;
+    transform: scale(1.05);
+}
+
+/* 🌟 Login Link */
+.signup-page .login-link {
+    margin-top: 10px;
+}
+
+.signup-page .login-link a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.signup-page .login-link a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+/* 🌟 Responsive Design for Mobile */
+@media (max-width: 500px) {
+    .signup-page .signup-box {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .signup-page .signup-box h2 {
+        font-size: 22px;
+    }
+
+    .signup-page .input-group input {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .signup-page .signup-btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
